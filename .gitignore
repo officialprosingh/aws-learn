@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Docs (local only)
+*.docx
+*.zip
+
+# Platform build artifacts (handled by platform/.gitignore)
+platform/node_modules/
+platform/dist/
+platform/dist.zip
+platform/amplify_outputs.json
+platform/amplifyconfiguration*
